@@ -4,7 +4,7 @@ build-backend = "maturin"
 
 [project]
 name = "pyradix-radiomics"
-version = "0.1.1"
+version = "0.1.2"
 description = "Fast, IBSI-compliant radiomics feature extraction for Python: a PyRadiomics 3.1.0-compatible alternative with a Rust engine"
 readme = "README.md"
 requires-python = ">=3.10"
@@ -69,7 +69,7 @@ dependencies = [
 pyradix = "pyradix.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/ar1so/pyradix"
+Homepage = "https://pyradix.com"
 Repository = "https://github.com/ar1so/pyradix"
 Documentation = "https://pyradix.readthedocs.io"
 Changelog = "https://github.com/ar1so/pyradix/blob/main/CHANGELOG.md"

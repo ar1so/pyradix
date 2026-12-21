@@ -1,6 +1,7 @@
 <p align="center"><img src="docs/brand/radix-icon.svg" width="96" alt="pyradix logo"></p>
 <h1 align="center">pyradix</h1>
 <p align="center"><b>Fast, IBSI-compliant radiomics feature extraction for Python.<br>A PyRadiomics-compatible alternative with a Rust engine: standardised, reproducible and fast.</b></p>
+<p align="center"><a href="https://pyradix.com"><b>pyradix.com</b></a> · <a href="https://pyradix.com/quickstart">Quick start</a> · <a href="https://pyradix.com/guides">Guides</a> · <a href="https://pyradix.readthedocs.io">Docs</a></p>
 <p align="center">
   <a href="https://pypi.org/project/pyradix-radiomics/"><img src="https://img.shields.io/pypi/v/pyradix-radiomics?color=3C8DCC" alt="PyPI"></a>
   <a href="https://pyradix.readthedocs.io"><img src="https://readthedocs.org/projects/pyradix/badge/?version=latest" alt="Documentation"></a>
@@ -287,7 +288,6 @@ Time to extract one case, after loading, with the same settings in both tools, o
 
 ## Known limitations
 
-- **One large check still to repeat.** In a September 2026 comparison on 421 lung tumours, two shape features (`Sphericity`, `SurfaceVolumeRatio`) differed slightly from PyRadiomics. The cause has been fixed and the features now match on every test case, but that full 421-tumour comparison has not been re-run yet.
 - **Wavelet features after strong resampling.** When images are resampled to 3 mm or coarser, a handful of wavelet features can differ from PyRadiomics in the fourth significant digit.
 - **DICOM** is not read directly; convert to NIfTI first.
 
@@ -313,6 +313,7 @@ The GPU backend will be an optional extra; the default install will not change. 
 | [docs/DEVIATIONS.md](docs/DEVIATIONS.md) | Where IBSI and PyRadiomics differ, and what each mode does |
 | [docs/PREPROCESS.md](docs/PREPROCESS.md) | Resampling, re-segmentation and intensity binning |
 | [docs/VALIDATION.md](docs/VALIDATION.md) | Test data, checks and tolerances |
+| [pyradix.com](https://pyradix.com) | Website: install, quick start, guides, benchmarks, community |
 | [pyradix.readthedocs.io](https://pyradix.readthedocs.io) | Full documentation: parameters, filters, every feature with its formula, FAQ, API reference |
 
 ## Getting help

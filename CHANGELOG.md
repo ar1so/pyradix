@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.1.2
+
+No change to feature values or the engine; this release updates the package
+page and documentation.
+
+- Project website: [pyradix.com](https://pyradix.com), with install steps,
+  guides, benchmarks and a migration guide from PyRadiomics. It is the
+  package's homepage on PyPI.
+- Documentation site on Read the Docs, with a page for every feature class,
+  the parameters, image filters, mode differences, validation and an FAQ.
+- Clearer PyPI description, keywords and citation metadata.
+
 ## 0.1.1
 
 - `pyradiomics` mode now bins intensities exactly as PyRadiomics 3.1.0 does: bin
