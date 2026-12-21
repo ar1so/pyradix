@@ -37,7 +37,6 @@ One extraction after loading, release build, same settings in both libraries, Ap
 
 ## Known gaps
 
-- **Lung1 cohort comparison needs a re-run.** The September 2026 run used an older shape mesh, which put `Sphericity` and `SurfaceVolumeRatio` just over the tolerance in about 60% of tumours. The current mesh matches PyRadiomics 3.1.0 on every test case; the 421-tumour run has not been repeated yet.
 - **Wavelet features after coarse resampling.** On PAT1 at 3 mm or 1.5 × 1.5 × 4 mm, 6–11 of 944 wavelet values differ by 2–5e-4.
 
 Method details: [VALIDATION.md](https://github.com/ar1so/pyradix/blob/main/docs/VALIDATION.md).

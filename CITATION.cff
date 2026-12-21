@@ -16,10 +16,10 @@ authors:
     family-names: Neshat Ghalibaf
     affiliation: ADIR, Tehran University of Medical Sciences
 repository-code: https://github.com/ar1so/pyradix
-url: https://github.com/ar1so/pyradix
+url: https://pyradix.com
 license: BSD-3-Clause
-version: 0.1.1
-date-released: 2026-11-18
+version: 0.1.2
+date-released: 2026-12-21
 keywords:
   - radiomics
   - ibsi
